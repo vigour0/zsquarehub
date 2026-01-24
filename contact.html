@@ -1,21 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Contact | ZSquareHub</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Contact ZSquareHub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
 
+<body>
 <header>
   <div class="container">
-    <h1 class="logo">ZSquareHub</h1>
+    <div class="logo">ZSquareHub</div>
     <nav>
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="ventures.html">Ventures</a>
       <a href="currency.html">Currency Recycling</a>
       <a href="contact.html">Contact</a>
+      <a href="legal.html">Legal</a>
     </nav>
   </div>
 </header>
@@ -23,20 +25,20 @@
 <section class="section light">
   <div class="container">
     <h2>Contact Us</h2>
-    <p>
-      For partnerships, business inquiries, or institutional engagements,
-      please contact us.
-    </p>
-    <p><strong>Email:</strong> operations@zsquarehub.com</p>
-    <p><strong>Partnerships:</strong> partnerships@zsquarehub.com</p>
+
+    <!-- Replace action URL with your Formspree endpoint -->
+    <form action="https://formspree.io/f/abcdwxyz" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="text" name="company" placeholder="Company / Organization">
+      <textarea name="message" rows="6" placeholder="Message or Proposal"></textarea>
+      <button type="submit">Submit Inquiry</button>
+    </form>
   </div>
 </section>
 
 <footer>
-  <div class="container">
-    <p>© 2021 ZSquareHub. All rights reserved.</p>
-  </div>
+© 2021 ZSquareHub · All Rights Reserved
 </footer>
-
 </body>
 </html>
